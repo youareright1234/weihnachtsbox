@@ -4,6 +4,8 @@ Ein Adventskalender zum Hören: Wenn man den Deckel der Box öffnet, gehen je na
 
 Gebaut mit Arduino Nano, Tiny RTC (DS1307) und DFPlayer Mini.
 
+📝 **Blog-Artikel zum Projekt, mit Bildern und der Geschichte dahinter:** [bkluestraeten.de/adventskiste](https://bkluestraeten.de/adventskiste/)
+
 ![Verdrahtung auf der Steckplatine](docs/verdrahtung.svg)
 
 ## Ablauf
